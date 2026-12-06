@@ -58,11 +58,11 @@ export default function Achievements() {
     },
     {
       title: "Finalist - MODEL X 2.0",
-      org: "IIT",
-      date: "2026",
-      desc: "Selected among the top 16 finalist teams in MODEL X 2.0, an inter-university AI and machine learning model-building challenge powered by Zuu Crew in partnership with IIT. Competed individually under Team Nexio (UOM), engineering and optimizing ML models to advance to the grand finale.",
+      org: "IEEE CIS SBC of IIT",
+      date: "Dec 2026",
+      desc: "Selected among the top 16 finalist teams in MODEL X 2.0, an inter-university AI and machine learning model-building challenge powered by Zuu Crew in partnership with IEEE CIS of IIT. Competed as an individual participant representing Team Nexio (UOM), engineering and optimizing ML models to advance to the grand finale.",
       icon: <Brain className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
-      tags: ["Machine Learning", "AI Challenge", "Team Nexio"]
+      tags: ["Machine Learning", "AI Challenge", "Team Nexio", "Solo Entry"]
     },
     {
       title: "Semi-Finalist - Mini Hackathon 2025",
