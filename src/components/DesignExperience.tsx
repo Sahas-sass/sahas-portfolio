@@ -43,11 +43,12 @@ export default function DesignExperience() {
     },
     {
       org: "FIT Moments",
-      role: "Marketing Pillar Assistant Head & Design Member",
-      term: "Dec 2025 - Present",
-      desc: "Managing marketing visuals, editorial graphics, and public engagement layouts for the Faculty of Information Technology media unit.",
+      role: "Head of Creative Design & Marketing Pillar",
+      term: "2026 - 2027",
+      desc: "Leading the Creative Design & Marketing Pillar for the Faculty of Information Technology media unit, overseeing visual direction, marketing campaigns, editorial graphics, and public engagement.",
       highlights: [
-        "Assistant Head of Marketing Pillar (Dec 2025 - Present)",
+        "Head of Creative Design & Marketing Pillar (2026 - 2027)",
+        "Assistant Head of Marketing Pillar (Dec 2025 - 2026)",
         "Design Committee Member (2024 - 2025)"
       ]
     },

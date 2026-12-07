@@ -70,8 +70,13 @@ export default function Leadership() {
       icon: <Megaphone size={20} />,
       roles: [
         {
+          title: "Head of Creative Design & Marketing Pillar",
+          term: "2026 - 2027",
+          desc: "Leading the Creative Design & Marketing Pillar, overseeing visual direction, branding, and marketing initiatives for the media unit."
+        },
+        {
           title: "Marketing Pillar Assistant Head",
-          term: "Dec 2025 - Present"
+          term: "Dec 2025 - 2026"
         },
         {
           title: "Design Committee Member",
