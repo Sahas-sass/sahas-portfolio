@@ -13,6 +13,25 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: "swiftdrop",
+    title: "SwiftDrop",
+    category: "tech",
+    shortDesc: "10-module Enterprise Courier & Parcel Delivery Platform across Web, Mobile, and Cloud Microservices.",
+    fullDesc: "Built as part of IN3101 Enterprise Application Development at the Faculty of Information Technology, University of Moratuwa (Group 13 – Team Nexio), SwiftDrop is an end-to-end logistics orchestration ecosystem tailored for the Sri Lankan delivery landscape across Web, Mobile, and Cloud Microservices.\n\nThe platform enforces strict Identity & RBAC Security via Supabase Auth, Google OAuth, and multi-role access controls (Customer, Courier, Merchant, Dispatcher, Admin) with staff approval workflows. Customers benefit from a server-side volumetric LKR pricing engine, real-time WebSocket GPS tracking, order history, and printable receipts, paired with a React Native / Expo 51 mobile app for live parcel tracking, courier manifests, camera Proof-of-Delivery (PoD), and push notifications.\n\nMy core focus was Fleet Dispatch & Service Configuration—engineering the unassigned parcel command center, live courier workload balancing with vehicle capacity guards, dynamic zone and surge rate configuration, merchant approvals, and AI smart dispatch matching. The ecosystem is rounded out by a Merchant B2B Portal with bulk order injection, API key rotation, HMAC-SHA256 signed webhooks with Dead-Letter Queue (DLQ) replay, RabbitMQ event notifications, operational SLA analytics, Gemini AI dispatch assistance, and Docker/Kubernetes microservice manifests.",
+    techStack: ["Next.js 16", "React Native", "Expo 51", "Node.js", "WebSockets", "Supabase", "RabbitMQ", "Gemini AI", "Docker", "Kubernetes"],
+    features: [
+      "Fleet Dispatch Command Center with workload balancing & AI smart matching",
+      "Dynamic LKR volumetric pricing engine & live WebSocket GPS tracking",
+      "RBAC security with Supabase Auth, Google OAuth & staff approval workflows",
+      "React Native / Expo 51 Client & Courier app with camera PoD & push alerts",
+      "Merchant B2B API with HMAC-SHA256 webhooks, DLQ replay & RabbitMQ events",
+      "Gemini-powered dispatch assistance & containerized Docker/Kubernetes microservices"
+    ],
+    liveUrl: "https://swiftdrop-livid.vercel.app/",
+    githubUrl: "https://github.com/yasindugunasekara/SWIFTDROP",
+    imageUrl: "/projects/swiftdrop.png"
+  },
+  {
     id: "vendorpulse",
     title: "VendorPulse",
     category: "tech",
