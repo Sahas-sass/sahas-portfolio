@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "@/context/ThemeContext";
-import { Trophy, Medal, Award, Terminal, Star, Brain } from "lucide-react";
+import { Trophy, Medal, Award, Terminal, Star, Brain, Flame } from "lucide-react";
 import FadeIn from "@/components/FadeIn";
 
 export default function Achievements() {
@@ -63,6 +63,14 @@ export default function Achievements() {
       desc: "Selected among the top 16 finalist teams in MODEL X 2.0, an inter-university AI and machine learning model-building challenge powered by Zuu Crew in partnership with IEEE CIS of IIT. Competed as an individual participant representing Team Nexio (UOM), engineering and optimizing ML models to advance to the grand finale.",
       icon: <Brain className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
       tags: ["Machine Learning", "AI Challenge", "Team Nexio", "Solo Entry"]
+    },
+    {
+      title: "Top 10 Finalist - Geveo Ignite",
+      org: "Geveo",
+      date: "Dec 2026",
+      desc: "Selected among the Top 10 Finalists in Geveo Ignite with Vestig, advancing to the final presentations organized by Geveo.",
+      icon: <Flame className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
+      tags: ["Vestig", "Top 10 Finalist", "Solo Entry"]
     },
     {
       title: "Semi-Finalist - Mini Hackathon 2025",
