@@ -25,6 +25,14 @@ export default function Achievements() {
       tags: ["Hackathon", "Architecture", "3rd Place"]
     },
     {
+      title: "3rd Place - Artemia 2.0",
+      org: "IEEE WIE Student Branch Affinity Group, University of Sri Jayewardenepura",
+      date: "Dec 2026",
+      desc: "Secured 3rd Place with Team Nexio in Artemia 2.0, organized by the IEEE Women in Engineering Student Branch Affinity Group of the University of Sri Jayewardenepura.",
+      icon: <Medal className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
+      tags: ["IEEE WIE", "Team Nexio", "3rd Place"]
+    },
+    {
       title: "Final Round Qualifier - Project Nova",
       org: "AIESEC in University of Sri Jayewardenepura",
       date: "Aug 2026",
