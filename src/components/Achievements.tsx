@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "@/context/ThemeContext";
-import { Trophy, Medal, Award, Terminal, Star, Brain, Flame } from "lucide-react";
+import { Trophy, Medal, Award, Terminal, Star, Brain, Flame, Lightbulb } from "lucide-react";
 import FadeIn from "@/components/FadeIn";
 
 export default function Achievements() {
@@ -79,6 +79,14 @@ export default function Achievements() {
       desc: "Selected among the Top 10 Finalists in Geveo Ignite with Vestig, advancing to the final presentations organized by Geveo.",
       icon: <Flame className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
       tags: ["Vestig", "Top 10 Finalist", "Solo Entry"]
+    },
+    {
+      title: "Phase 02 Qualifier - INNOVA 2.0",
+      org: "IEEE Computer Society, Wayamba University of Sri Lanka",
+      date: "Dec 2026",
+      desc: "Advanced from Phase 01 to Phase 02 of INNOVA 2.0 as a team, moving on to develop a working prototype of our proposed solution.",
+      icon: <Lightbulb className={mode === "tech" ? "text-gold-rich" : "text-purple-400"} size={24} />,
+      tags: ["IEEE CS", "Prototype Phase", "Phase 02"]
     },
     {
       title: "Semi-Finalist - Mini Hackathon 2025",
